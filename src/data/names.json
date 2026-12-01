@@ -1,0 +1,794 @@
+[
+    {
+        "id":  1,
+        "ar":  "ٱللَّٰه",
+        "en":  "Allah",
+        "mean":  "The God",
+        "mean_ar":  "الإله الحق",
+        "desc":  "The One and Only Deity, the Creator and Sustainer of the universe."
+    },
+    {
+        "id":  2,
+        "ar":  "ٱلرَّحْمَٰن",
+        "en":  "Ar-Rahman",
+        "mean":  "The Most Gracious",
+        "mean_ar":  "ذو الرحمة الواسعة",
+        "desc":  "He who wills goodness and mercy for all His creatures."
+    },
+    {
+        "id":  3,
+        "ar":  "ٱلرَّحِيم",
+        "en":  "Ar-Rahim",
+        "mean":  "The Most Merciful",
+        "mean_ar":  "ذو الرحمة الواصلة",
+        "desc":  "He who acts with extreme kindness specifically to the believers."
+    },
+    {
+        "id":  4,
+        "ar":  "ٱلْمَلِك",
+        "en":  "Al-Malik",
+        "mean":  "The King",
+        "mean_ar":  "المالك لكل شيء",
+        "desc":  "The Sovereign Lord, The One with the complete Dominion."
+    },
+    {
+        "id":  5,
+        "ar":  "ٱلْقُدُّوس",
+        "en":  "Al-Quddus",
+        "mean":  "The Most Holy",
+        "mean_ar":  "المنزه عن كل عيب",
+        "desc":  "The One who is pure from any imperfection and transcends all flaws."
+    },
+    {
+        "id":  6,
+        "ar":  "ٱلسَّلَام",
+        "en":  "As-Salam",
+        "mean":  "The Source of Peace",
+        "mean_ar":  "ناشر السلام",
+        "desc":  "The Source of Peace and Safety, the One who is free from all defects."
+    },
+    {
+        "id":  7,
+        "ar":  "ٱلْمُؤْمِن",
+        "en":  "Al-Mu\u0027min",
+        "mean":  "The Granter of Security",
+        "mean_ar":  "المصدق لرسله",
+        "desc":  "The One who gives faith and security to His creation."
+    },
+    {
+        "id":  8,
+        "ar":  "ٱلْمُهَيْمِن",
+        "en":  "Al-Muhaymin",
+        "mean":  "The Guardian",
+        "mean_ar":  "الرقيب الحافظ",
+        "desc":  "The Controller, The Watcher, The One who preserves all things."
+    },
+    {
+        "id":  9,
+        "ar":  "ٱلْعَزِيز",
+        "en":  "Al-Aziz",
+        "mean":  "The Almighty",
+        "mean_ar":  "القوي الغالب",
+        "desc":  "The Victorious, The Mighty One who cannot be overcome."
+    },
+    {
+        "id":  10,
+        "ar":  "ٱلْجَبَّار",
+        "en":  "Al-Jabbar",
+        "mean":  "The Compeller",
+        "mean_ar":  "الذي يجبر القلوب",
+        "desc":  "The Restorer, The One who compels all things to His will."
+    },
+    {
+        "id":  11,
+        "ar":  "ٱلْمُتَكَبِّر",
+        "en":  "Al-Mutakabbir",
+        "mean":  "The Supreme",
+        "mean_ar":  "صاحب الكبرياء",
+        "desc":  "The Majestic, The One who manifests Greatness in everything."
+    },
+    {
+        "id":  12,
+        "ar":  "ٱلْخَالِق",
+        "en":  "Al-Khaliq",
+        "mean":  "The Creator",
+        "mean_ar":  "المبدع لكل شيء",
+        "desc":  "The Maker, The Creator of all things from non-existence."
+    },
+    {
+        "id":  13,
+        "ar":  "ٱلْبَارِئ",
+        "en":  "Al-Bari\u0027",
+        "mean":  "The Evolver",
+        "mean_ar":  "الموجد من العدم",
+        "desc":  "The Maker of Order, The Developer who brings things into being."
+    },
+    {
+        "id":  14,
+        "ar":  "ٱلْمُصَوِّر",
+        "en":  "Al-Musawwir",
+        "mean":  "The Fashioner",
+        "mean_ar":  "معطي الصور",
+        "desc":  "The One who fashions and shapes each creation perfectly."
+    },
+    {
+        "id":  15,
+        "ar":  "ٱلْغَفَّار",
+        "en":  "Al-Ghaffar",
+        "mean":  "The Constant Forgiver",
+        "mean_ar":  "الكثير المغفرة",
+        "desc":  "The Forgiver, The One who forgives sins repeatedly."
+    },
+    {
+        "id":  16,
+        "ar":  "ٱلْقَهَّار",
+        "en":  "Al-Qahhar",
+        "mean":  "The All-Dominant",
+        "mean_ar":  "الغالب القاهر",
+        "desc":  "The Subduer, The One who prevails over everything."
+    },
+    {
+        "id":  17,
+        "ar":  "ٱلْوَهَّاب",
+        "en":  "Al-Wahhab",
+        "mean":  "The Bestower",
+        "mean_ar":  "الكثير العطاء",
+        "desc":  "The Giver of Gifts, The One who gives without expectation of return."
+    },
+    {
+        "id":  18,
+        "ar":  "ٱلرَّزَّاق",
+        "en":  "Ar-Razzaq",
+        "mean":  "The Provider",
+        "mean_ar":  "رزاق كل كائن",
+        "desc":  "The Sustainer, The One who provides for all living beings."
+    },
+    {
+        "id":  19,
+        "ar":  "ٱلْفَتَّاح",
+        "en":  "Al-Fattah",
+        "mean":  "The Opener",
+        "mean_ar":  "فتاح أبواب الخير",
+        "desc":  "The Opener of closed doors, The Judge who opens the path to mercy."
+    },
+    {
+        "id":  20,
+        "ar":  "ٱلْعَلِيم",
+        "en":  "Al-\u0027Alim",
+        "mean":  "The All-Knowing",
+        "mean_ar":  "المحيط بكل شيء",
+        "desc":  "The Knower of All, who knows what was, what is, and what will be."
+    },
+    {
+        "id":  21,
+        "ar":  "ٱلْقَابِض",
+        "en":  "Al-Qabid",
+        "mean":  "The Withholder",
+        "mean_ar":  "الذي يقبض الرزق",
+        "desc":  "The Constrictor, The One who withholds according to His wisdom."
+    },
+    {
+        "id":  22,
+        "ar":  "ٱلْبَاسِط",
+        "en":  "Al-Basit",
+        "mean":  "The Extender",
+        "mean_ar":  "الذي يبسط الرزق",
+        "desc":  "The Expander, The Munificent who provides generously."
+    },
+    {
+        "id":  23,
+        "ar":  "ٱلْخَافِض",
+        "en":  "Al-Khafid",
+        "mean":  "The Reducer",
+        "mean_ar":  "المذل للمتكبرين",
+        "desc":  "The Abaser, The One who lowers whom He wills."
+    },
+    {
+        "id":  24,
+        "ar":  "ٱلرَّافِع",
+        "en":  "Ar-Rafi\u0027",
+        "mean":  "The Exalter",
+        "mean_ar":  "المعز للمؤمنين",
+        "desc":  "The Exalter, The One who elevates whom He wills."
+    },
+    {
+        "id":  25,
+        "ar":  "ٱلْمُعِزّ",
+        "en":  "Al-Mu\u0027izz",
+        "mean":  "The Honorer",
+        "mean_ar":  "واهب العزة",
+        "desc":  "The Giver of Honors to those who obey Him."
+    },
+    {
+        "id":  26,
+        "ar":  "ٱلْمُذِلّ",
+        "en":  "Al-Mudhill",
+        "mean":  "The Humiliator",
+        "mean_ar":  "مذل الجبارين",
+        "desc":  "The One who humiliates those who are arrogant and disobedient."
+    },
+    {
+        "id":  27,
+        "ar":  "ٱلسَّمِيع",
+        "en":  "As-Sami\u0027",
+        "mean":  "The All-Hearing",
+        "mean_ar":  "السامع لكل شيء",
+        "desc":  "The Hearer of All, nothing escapes His hearing."
+    },
+    {
+        "id":  28,
+        "ar":  "ٱلْبَصِير",
+        "en":  "Al-Basir",
+        "mean":  "The All-Seeing",
+        "mean_ar":  "المبصر لكل شيء",
+        "desc":  "The Seer of All, nothing is hidden from His sight."
+    },
+    {
+        "id":  29,
+        "ar":  "ٱلْحَكَم",
+        "en":  "Al-Hakam",
+        "mean":  "The Judge",
+        "mean_ar":  "القاضي بالعدل",
+        "desc":  "The Arbitrator, The Judge whose decree is final."
+    },
+    {
+        "id":  30,
+        "ar":  "ٱلْعَدْل",
+        "en":  "Al-\u0027Adl",
+        "mean":  "The Just",
+        "mean_ar":  "المنصف العادل",
+        "desc":  "The Just, the One who is absolutely impartial."
+    },
+    {
+        "id":  31,
+        "ar":  "ٱللَّطِيف",
+        "en":  "Al-Latif",
+        "mean":  "The Subtle One",
+        "mean_ar":  "الرفيق بعباده",
+        "desc":  "The Gentle, The Subtly Kind who knows the finest details."
+    },
+    {
+        "id":  32,
+        "ar":  "ٱلْخَبِير",
+        "en":  "Al-Khabir",
+        "mean":  "The All-Aware",
+        "mean_ar":  "العالم بالخفايا",
+        "desc":  "The All-Aware, from whom no secret is hidden."
+    },
+    {
+        "id":  33,
+        "ar":  "ٱلْحَلِيم",
+        "en":  "Al-Halim",
+        "mean":  "The Forbearing",
+        "mean_ar":  "الصادح بالعفو",
+        "desc":  "The Clement, The One who is patient and does not hasten punishment."
+    },
+    {
+        "id":  34,
+        "ar":  "ٱلْعَظِيم",
+        "en":  "Al-\u0027Azim",
+        "mean":  "The Magnificent",
+        "mean_ar":  "ذو العظمة",
+        "desc":  "The Magnificent, The One whose greatness is beyond comprehension."
+    },
+    {
+        "id":  35,
+        "ar":  "ٱلْغَفُور",
+        "en":  "Al-Ghafur",
+        "mean":  "The All-Forgiving",
+        "mean_ar":  "الساتر للذنوب",
+        "desc":  "The Forgiving, The One who covers and forgives sins."
+    },
+    {
+        "id":  36,
+        "ar":  "ٱلشَّكُور",
+        "en":  "Ash-Shakur",
+        "mean":  "The Appreciative",
+        "mean_ar":  "المثيب على الطاعة",
+        "desc":  "The Rewarder of thankfulness and good deeds."
+    },
+    {
+        "id":  37,
+        "ar":  "ٱلْعَلِيّ",
+        "en":  "Al-\u0027Aliyy",
+        "mean":  "The Most High",
+        "mean_ar":  "رفيع القدر",
+        "desc":  "The Highest, The One who is above all creation."
+    },
+    {
+        "id":  38,
+        "ar":  "ٱلْكَبِير",
+        "en":  "Al-Kabir",
+        "mean":  "The Most Great",
+        "mean_ar":  "العظيم الكبرياء",
+        "desc":  "The Great, The One who is infinitely vast in majesty."
+    },
+    {
+        "id":  39,
+        "ar":  "ٱلْحَفِيظ",
+        "en":  "Al-Hafiz",
+        "mean":  "The Preserver",
+        "mean_ar":  "الحافظ لكل شيء",
+        "desc":  "The Preserver, The One who protects and keeps all things."
+    },
+    {
+        "id":  40,
+        "ar":  "ٱلْمُقِيت",
+        "en":  "Al-Muqit",
+        "mean":  "The Sustainer",
+        "mean_ar":  "المعطي للرزق",
+        "desc":  "The Nourisher who provides sustenance to all souls."
+    },
+    {
+        "id":  41,
+        "ar":  "ٱلْحَسِيب",
+        "en":  "Al-Hasib",
+        "mean":  "The Reckoner",
+        "mean_ar":  "المحاسب لعباده",
+        "desc":  "The Accounter who is sufficient for His servants."
+    },
+    {
+        "id":  42,
+        "ar":  "ٱلْجَلِيل",
+        "en":  "Al-Jalil",
+        "mean":  "The Majestic",
+        "mean_ar":  "صاحب الجلال",
+        "desc":  "The Mighty, The One characterized by greatness and glory."
+    },
+    {
+        "id":  43,
+        "ar":  "ٱلْكَرِيم",
+        "en":  "Al-Karim",
+        "mean":  "The Generous",
+        "mean_ar":  "الجواد المتفضل",
+        "desc":  "The Bountiful, The One who gives generously without being asked."
+    },
+    {
+        "id":  44,
+        "ar":  "ٱلرَّقِيب",
+        "en":  "Ar-Raqib",
+        "mean":  "The Watchful",
+        "mean_ar":  "الملاحظ المتابع",
+        "desc":  "The Watchful One who never misses a detail."
+    },
+    {
+        "id":  45,
+        "ar":  "ٱلْمُجِيب",
+        "en":  "Al-Mujib",
+        "mean":  "The Responsive",
+        "mean_ar":  "المجيب للدعاء",
+        "desc":  "The Responder to the prayers of those who call upon Him."
+    },
+    {
+        "id":  46,
+        "ar":  "ٱلْوَاسِع",
+        "en":  "Al-Wasi\u0027",
+        "mean":  "The All-Encompassing",
+        "mean_ar":  "المحيط بكل شيء",
+        "desc":  "The Vast, The All-Encompassing in mercy and knowledge."
+    },
+    {
+        "id":  47,
+        "ar":  "ٱلْحَكِيم",
+        "en":  "Al-Hakim",
+        "mean":  "The Wise",
+        "mean_ar":  "المصيب في فعله",
+        "desc":  "The Wise, The One who does everything with purpose and wisdom."
+    },
+    {
+        "id":  48,
+        "ar":  "ٱلْوَدُود",
+        "en":  "Al-Wadud",
+        "mean":  "The Loving",
+        "mean_ar":  "المحب لعباده",
+        "desc":  "The One who loves His righteous servants and is loved by them."
+    },
+    {
+        "id":  49,
+        "ar":  "ٱلْمَجِيد",
+        "en":  "Al-Majid",
+        "mean":  "The Glorious",
+        "mean_ar":  "الشريف في ذاته",
+        "desc":  "The Most Glorious One, perfect in His attributes."
+    },
+    {
+        "id":  50,
+        "ar":  "ٱلْبَاعِث",
+        "en":  "Al-Ba\u0027ith",
+        "mean":  "The Resurrector",
+        "mean_ar":  "باعث الموتى",
+        "desc":  "The One who will raise the dead on the Day of Resurrection."
+    },
+    {
+        "id":  51,
+        "ar":  "ٱلشَّهِيد",
+        "en":  "Ash-Shahid",
+        "mean":  "The Witness",
+        "mean_ar":  "المطلع على كل شيء",
+        "desc":  "The Witness, from whom nothing is absent or hidden."
+    },
+    {
+        "id":  52,
+        "ar":  "ٱلْحَقّ",
+        "en":  "Al-Haqq",
+        "mean":  "The Truth",
+        "mean_ar":  "الثابت وجوده",
+        "desc":  "The Truth, the only one whose existence is undeniable."
+    },
+    {
+        "id":  53,
+        "ar":  "ٱلْوَكِيل",
+        "en":  "Al-Wakil",
+        "mean":  "The Trustee",
+        "mean_ar":  "المفوض إليه الأمور",
+        "desc":  "The Trustee, the One who is sufficient for those who rely on Him."
+    },
+    {
+        "id":  54,
+        "ar":  "ٱلْقَوِيّ",
+        "en":  "Al-Qawiyy",
+        "mean":  "The Strong",
+        "mean_ar":  "تام القدرة",
+        "desc":  "The Strong, whose power is complete and absolute."
+    },
+    {
+        "id":  55,
+        "ar":  "ٱلْمَتِين",
+        "en":  "Al-Matin",
+        "mean":  "The Firm",
+        "mean_ar":  "شديد القوة",
+        "desc":  "The Firm, the One who never tires and is never weak."
+    },
+    {
+        "id":  56,
+        "ar":  "ٱلْوَلِيّ",
+        "en":  "Al-Waliyy",
+        "mean":  "The Friend",
+        "mean_ar":  "النصير والمحب",
+        "desc":  "The Protecting Friend, the Patron of the believers."
+    },
+    {
+        "id":  57,
+        "ar":  "ٱلْحَمِيد",
+        "en":  "Al-Hamid",
+        "mean":  "The Praiseworthy",
+        "mean_ar":  "المستحق للحمد",
+        "desc":  "The All Praiseworthy, to whom all praise belongs."
+    },
+    {
+        "id":  58,
+        "ar":  "ٱلْمُحْصِي",
+        "en":  "Al-Muhsi",
+        "mean":  "The Accounter",
+        "mean_ar":  "الحافظ لعدد الأشياء",
+        "desc":  "The Accounter, who knows the count of everything."
+    },
+    {
+        "id":  59,
+        "ar":  "ٱلْمُبْدِئ",
+        "en":  "Al-Mubdi\u0027",
+        "mean":  "The Originator",
+        "mean_ar":  "الموجد للأشياء",
+        "desc":  "The Originator, who begins creation without a model."
+    },
+    {
+        "id":  60,
+        "ar":  "ٱلْمُعِيد",
+        "en":  "Al-Mu\u0027id",
+        "mean":  "The Restorer",
+        "mean_ar":  "مرجع المخلوقات",
+        "desc":  "The Restorer, who will return creation after its death."
+    },
+    {
+        "id":  61,
+        "ar":  "ٱلْمُحْيِي",
+        "en":  "Al-Muhyi",
+        "mean":  "The Giver of Life",
+        "mean_ar":  "باعث الحياة",
+        "desc":  "The Giver of Life to all things."
+    },
+    {
+        "id":  62,
+        "ar":  "ٱلْمُمِيت",
+        "en":  "Al-Mumit",
+        "mean":  "The Taker of Life",
+        "mean_ar":  "مميت الأحياء",
+        "desc":  "The Bringer of Death to all living creatures."
+    },
+    {
+        "id":  63,
+        "ar":  "ٱلْحَيّ",
+        "en":  "Al-Hayy",
+        "mean":  "The Ever-Living",
+        "mean_ar":  "دائم الوجود",
+        "desc":  "The Ever-Living, whose existence has no beginning or end."
+    },
+    {
+        "id":  64,
+        "ar":  "ٱلْقَيُّوم",
+        "en":  "Al-Qayyum",
+        "mean":  "The Self-Subsisting",
+        "mean_ar":  "القائم بنفسه",
+        "desc":  "The Self-Subsisting, the Sustainer of all existence."
+    },
+    {
+        "id":  65,
+        "ar":  "ٱلْوَاجِد",
+        "en":  "Al-Wajid",
+        "mean":  "The Finder",
+        "mean_ar":  "الغني عن غيره",
+        "desc":  "The Perceiver, who finds everything He seeks."
+    },
+    {
+        "id":  66,
+        "ar":  "ٱلْمَاجِد",
+        "en":  "Al-Majid",
+        "mean":  "The Noble",
+        "mean_ar":  "كثير المجد",
+        "desc":  "The Illustrious, the Magnificent in His attributes."
+    },
+    {
+        "id":  67,
+        "ar":  "ٱلْوَاحِد",
+        "en":  "Al-Wahid",
+        "mean":  "The One",
+        "mean_ar":  "المتفرد بذاته",
+        "desc":  "The One, unique in His essence and attributes."
+    },
+    {
+        "id":  68,
+        "ar":  "ٱلصَّمَد",
+        "en":  "As-Samad",
+        "mean":  "The Eternal",
+        "mean_ar":  "المقصود في الحوائج",
+        "desc":  "The Eternal, the One upon whom all depend while He depends on none."
+    },
+    {
+        "id":  69,
+        "ar":  "ٱلْقَادِر",
+        "en":  "Al-Qadir",
+        "mean":  "The Capable",
+        "mean_ar":  "المتمكن من فعله",
+        "desc":  "The Capable, who has power to do everything."
+    },
+    {
+        "id":  70,
+        "ar":  "ٱلْمُقْتَدِر",
+        "en":  "Al-Muqtadir",
+        "mean":  "The Powerful",
+        "mean_ar":  "تام القدرة",
+        "desc":  "The All-Determining, the One who executes His will through power."
+    },
+    {
+        "id":  71,
+        "ar":  "ٱلْمُقَدِّم",
+        "en":  "Al-Muqaddim",
+        "mean":  "The Expediter",
+        "mean_ar":  "مقرب الأشياء",
+        "desc":  "The Expediter, the One who brings forward what He wills."
+    },
+    {
+        "id":  72,
+        "ar":  "ٱلْمُؤَخِّر",
+        "en":  "Al-Mu\u0027akhkhir",
+        "mean":  "The Delayer",
+        "mean_ar":  "مؤخر الأشياء",
+        "desc":  "The Delayer, the One who sets back what He wills."
+    },
+    {
+        "id":  73,
+        "ar":  "ٱلْأَوَّل",
+        "en":  "Al-Awwal",
+        "mean":  "The First",
+        "mean_ar":  "السابق لكل شيء",
+        "desc":  "The First, whose existence has no beginning."
+    },
+    {
+        "id":  74,
+        "ar":  "ٱلْآخِر",
+        "en":  "Al-Akhir",
+        "mean":  "The Last",
+        "mean_ar":  "الباقي بعد الفناء",
+        "desc":  "The Last, whose existence has no end."
+    },
+    {
+        "id":  75,
+        "ar":  "ٱلظَّاهِر",
+        "en":  "Az-Zahir",
+        "mean":  "The Manifest",
+        "mean_ar":  "الغالب الواضح",
+        "desc":  "The Manifest, the One whose existence is clear by His signs."
+    },
+    {
+        "id":  76,
+        "ar":  "ٱلْبَاطِن",
+        "en":  "Al-Batin",
+        "mean":  "The Hidden",
+        "mean_ar":  "الخفي عن الأبصار",
+        "desc":  "The Hidden, the One who cannot be seen by physical eyes."
+    },
+    {
+        "id":  77,
+        "ar":  "ٱلْوَالِي",
+        "en":  "Al-Wali",
+        "mean":  "The Governor",
+        "mean_ar":  "المتولي للأمور",
+        "desc":  "The Patron, the Governor who manages all affairs."
+    },
+    {
+        "id":  78,
+        "ar":  "ٱلْمُتَعَالِي",
+        "en":  "Al-Muta\u0027ali",
+        "mean":  "The Supreme",
+        "mean_ar":  "رفيع الدرجات",
+        "desc":  "The Self Exalted, far above any flaws or partners."
+    },
+    {
+        "id":  79,
+        "ar":  "ٱلْبَرّ",
+        "en":  "Al-Barr",
+        "mean":  "The Source of Goodness",
+        "mean_ar":  "كثير الإحسان",
+        "desc":  "The Most Kind and Righteous in treating His creation."
+    },
+    {
+        "id":  80,
+        "ar":  "ٱلتَّوَّاب",
+        "en":  "At-Tawwab",
+        "mean":  "The Acceptor of Repentance",
+        "mean_ar":  "قابل التوبة",
+        "desc":  "The Ever-Pardoning, who accepts repentance from His servants."
+    },
+    {
+        "id":  81,
+        "ar":  "ٱلْمُنْتَقِم",
+        "en":  "Al-Muntaqim",
+        "mean":  "The Avenger",
+        "mean_ar":  "معاقب الظالمين",
+        "desc":  "The Avenger, who punishes the persistent transgressors."
+    },
+    {
+        "id":  82,
+        "ar":  "ٱلْعَفُوّ",
+        "en":  "Al-\u0027Afuww",
+        "mean":  "The Pardoner",
+        "mean_ar":  "ماحي الذنوب",
+        "desc":  "The Pardoner, who wipes away sins as if they never happened."
+    },
+    {
+        "id":  83,
+        "ar":  "ٱلرَّءُوف",
+        "en":  "Ar-Ra\u0027uf",
+        "mean":  "The Compassionate",
+        "mean_ar":  "شديد الرحمة",
+        "desc":  "The Clement, extremely compassionate and pitying."
+    },
+    {
+        "id":  84,
+        "ar":  "مَالِكُ ٱلْمُلْكُ",
+        "en":  "Malik-ul-Mulk",
+        "mean":  "Master of Sovereignty",
+        "mean_ar":  "صاحب الملك",
+        "desc":  "The Owner of All Sovereignty and Kingdom."
+    },
+    {
+        "id":  85,
+        "ar":  "ذُو ٱلْجَلَالِ وَٱلْإِكْرَامِ",
+        "en":  "Zul-Jalali-wal-Ikram",
+        "mean":  "Lord of Majesty and Generosity",
+        "mean_ar":  "صاحب العظمة والكرم",
+        "desc":  "The Lord of Majesty and Generosity."
+    },
+    {
+        "id":  86,
+        "ar":  "ٱلْمُقْسِط",
+        "en":  "Al-Muqsit",
+        "mean":  "The Equitable",
+        "mean_ar":  "العادل في حكمه",
+        "desc":  "The Equitable, who ensures justice for everyone."
+    },
+    {
+        "id":  87,
+        "ar":  "ٱلْجَامِع",
+        "en":  "Al-Jami\u0027",
+        "mean":  "The Gatherer",
+        "mean_ar":  "جامع الخلق",
+        "desc":  "The Gatherer of all creation on the Day of Judgement."
+    },
+    {
+        "id":  88,
+        "ar":  "ٱلْغَنِيّ",
+        "en":  "Al-Ghaniyy",
+        "mean":  "The Self-Sufficient",
+        "mean_ar":  "المستغني عن غيره",
+        "desc":  "The All-Rich, the One who is independent of all need."
+    },
+    {
+        "id":  89,
+        "ar":  "ٱلْمُغْنِي",
+        "en":  "Al-Mughni",
+        "mean":  "The Enricher",
+        "mean_ar":  "معطي الغنى",
+        "desc":  "The Enricher, who provides wealth and satisfaction."
+    },
+    {
+        "id":  90,
+        "ar":  "ٱلْمَانِع",
+        "en":  "Al-Mani\u0027",
+        "mean":  "The Preventer",
+        "mean_ar":  "الحامي المانع",
+        "desc":  "The Withholder, the One who shields and defends."
+    },
+    {
+        "id":  91,
+        "ar":  "ٱلضَّارّ",
+        "en":  "Ad-Darr",
+        "mean":  "The Distresser",
+        "mean_ar":  "المبتلي",
+        "desc":  "The One who can cause harm to whom He wills for a purpose."
+    },
+    {
+        "id":  92,
+        "ar":  "ٱلنَّافِع",
+        "en":  "An-Nafi\u0027",
+        "mean":  "The Propitious",
+        "mean_ar":  "ناشر النفع",
+        "desc":  "The Benefactor, the Source of all benefit."
+    },
+    {
+        "id":  93,
+        "ar":  "ٱلنُّور",
+        "en":  "An-Nur",
+        "mean":  "The Light",
+        "mean_ar":  "منير السماوات",
+        "desc":  "The Light, who illuminates the heavens and the earth."
+    },
+    {
+        "id":  94,
+        "ar":  "ٱلْهَادِي",
+        "en":  "Al-Hadi",
+        "mean":  "The Guide",
+        "mean_ar":  "مرشد القلوب",
+        "desc":  "The Guide, who leads hearts to the truth."
+    },
+    {
+        "id":  95,
+        "ar":  "ٱلْبَدِيع",
+        "en":  "Al-Badi\u0027",
+        "mean":  "The Incomparable",
+        "mean_ar":  "خالق بلا مثال",
+        "desc":  "The Originator, who created everything uniquely."
+    },
+    {
+        "id":  96,
+        "ar":  "ٱلْبَاقِي",
+        "en":  "Al-Baqi",
+        "mean":  "The Everlasting",
+        "mean_ar":  "دائم البقاء",
+        "desc":  "The Everlasting, whose existence never ends."
+    },
+    {
+        "id":  97,
+        "ar":  "ٱلْوَارِث",
+        "en":  "Al-Warith",
+        "mean":  "The Inheritor",
+        "mean_ar":  "وارث كل شيء",
+        "desc":  "The Inheritor, to whom everything returns after its end."
+    },
+    {
+        "id":  98,
+        "ar":  "ٱلرَّشِيد",
+        "en":  "Ar-Rashid",
+        "mean":  "The Guide to Right Path",
+        "mean_ar":  "الهادي للصواب",
+        "desc":  "The Guide to the Right Path through wisdom."
+    },
+    {
+        "id":  99,
+        "ar":  "ٱلصَّبُور",
+        "en":  "As-Sabur",
+        "mean":  "The Patient",
+        "mean_ar":  "الحليم الصبور",
+        "desc":  "The Patient, who does not hasten to punish sinners."
+    }
+]

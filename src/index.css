@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+/* Tailwind 4: استخدم الكلاس .dark بدلاً من تفضيل نظام التشغيل */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Tajawal', system-ui, sans-serif;
+  --font-serif: 'Amiri', serif;
+  --font-kufi: 'Reem Kufi', sans-serif;
+  --color-gold-100: #F9F1D8;
+  --color-gold-300: #EAD49B;
+  --color-gold-400: #E1C16E;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #AA8C2C;
+  --color-islamic-teal: #0F766E;
+  --color-islamic-dark: #022C22;
+  --color-islamic-midnight: #0F172A;
+}
+
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); }
+
+.glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+.dark .glass { background: rgba(15, 23, 42, 0.68); border-color: rgba(255, 255, 255, 0.08); }
+
+.glass-3d {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  border-left: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+.dark .glass-3d {
+  background: rgba(30, 41, 59, 0.88);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+.arabesque {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4AF37' fill-opacity='0.055'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.loader {
+  border: 3px solid rgba(148, 163, 184, 0.3);
+  border-top-color: var(--color-gold-500);
+  border-radius: 9999px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes beam { to { transform: rotate(360deg); } }
+
+.name-card { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s, border-color .35s; }
+.name-card:hover { transform: translateY(-6px); box-shadow: 0 18px 34px -12px rgba(15, 118, 110, .35); }
+
+::selection { background: var(--color-gold-400); color: #0F172A; }

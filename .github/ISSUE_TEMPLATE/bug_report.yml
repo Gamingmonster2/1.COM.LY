@@ -1,0 +1,34 @@
+name: بلاغ خطأ
+description: أبلغ عن مشكلة في الموقع أو الواجهة
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: ما المشكلة؟
+      description: اشرح ما حدث وما الذي كنت تتوقعه.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: خطوات إعادة الإنتاج
+      value: |
+        1. افتح ...
+        2. اضغط ...
+        3. تظهر المشكلة ...
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: الوضع
+      options: ["نهاري", "ليلي", "كلاهما"]
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: المتصفح والجهاز
+      placeholder: "مثال: Chrome على Android 14"

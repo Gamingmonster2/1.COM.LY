@@ -1,0 +1,24 @@
+name: تصحيح نصي أو شرعي
+description: اقترح تصحيحاً في الأسماء أو المعاني مع المصدر
+title: "[Text]: "
+labels: ["text-correction"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: الاسم أو النص المراد تصحيحه
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: التصحيح المقترح
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: المصدر المعتمد
+      description: آية، حديث، أو مرجع موثوق مع الرابط إن أمكن.
+    validations:
+      required: true
